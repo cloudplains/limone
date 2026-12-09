@@ -3,9 +3,11 @@
 仓库：https://github.com/cloudplains/limone
 分支：`main`
 代码基线：IPTV-API v3.1.0（Guovin/iptv-api），已裁剪为 Actions 生成订阅所需的最小集合
-（已删除：docs、desktop_ui、tkinter_ui、static、tests、Docker 相关文件、
+（已删除：docs、desktop_ui、tkinter_ui、tests、Docker 相关文件、
 nginx-rtmp-win32 运行时、README_en、上游 .github 杂项；
-保留了 39MB 的 IP 归属地库——`utils/channel.py` 导入时即加载，删了工作流会崩）
+保留了 39MB 的 IP 归属地库——`utils/channel.py` 导入时即加载，删了工作流会崩；
+`static/images/` 只保留了 5 个文件：favicon.svg 是 `scripts/publish_results.py`
+生成 Pages 站点时的必需项，logo.svg / qrcode.jpg / alipay.jpg / appreciate.jpg 供 README 显示）
 
 ---
 
