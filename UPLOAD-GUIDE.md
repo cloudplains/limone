@@ -1,8 +1,11 @@
 # limone 部署状态与后续操作
 
 仓库：https://github.com/cloudplains/limone
-分支：`main` ｜ 提交：4 个 ｜ 文件：316 个 / 57.11 MB
-代码基线：IPTV-API v3.1.0（Guovin/iptv-api）
+分支：`main`
+代码基线：IPTV-API v3.1.0（Guovin/iptv-api），已裁剪为 Actions 生成订阅所需的最小集合
+（已删除：docs、desktop_ui、tkinter_ui、static、tests、Docker 相关文件、
+nginx-rtmp-win32 运行时、README_en、上游 .github 杂项；
+保留了 39MB 的 IP 归属地库——`utils/channel.py` 导入时即加载，删了工作流会崩）
 
 ---
 
