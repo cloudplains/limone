@@ -1,4 +1,4 @@
-name: Generate playlist manually
+name: Generate playlist
 
 # 本仓库是独立新建的仓库（不是 Guovin/iptv-api 的 fork），因此按需求启用每周定时运行。
 # 结果仍只通过 Pages Artifact 与每次运行独立的 Release 发布，不提交回 Git。
