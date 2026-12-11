@@ -258,12 +258,22 @@ jobs:
           fi
 
           mapfile -d '' local_assets < <(find release-assets -maxdepth 1 -type f -print0 | sort -z)
-          gh release create "$RELEASE_TAG" "${local_assets[@]}" \
-            --repo "$GITHUB_REPOSITORY" \
-            --target "$SOURCE_SHA" \
-            --title "$release_title" \
-            --notes "$release_notes" \
-            --prerelease
+          for attempt in 1 2 3; do
+            if gh release create "$RELEASE_TAG" "${local_assets[@]}" \
+              --repo "$GITHUB_REPOSITORY" \
+              --target "$SOURCE_SHA" \
+              --title "$release_title" \
+              --notes "$release_notes" \
+              --prerelease; then
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Creating the release failed after 3 attempts"
+              exit 1
+            fi
+            echo "::warning::Release creation attempt $attempt failed, retrying in 15s"
+            sleep 15
+          done
 
           find release-assets -maxdepth 1 -type f -printf '%f\n' | sort > /tmp/local-assets.txt
           gh release view "$RELEASE_TAG" \
