@@ -206,7 +206,8 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
   deploy-pages:
-    needs: [generate, publish-release]
+    # 只依赖 generate：发布 Pages 是主产出，不应被次要的 Release 步骤阻塞
+    needs: [generate]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
