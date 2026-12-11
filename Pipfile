@@ -6,12 +6,6 @@ verify_ssl = true
 [scripts]
 dev = "python main.py"
 service = "python service/app.py"
-ui = "python -m desktop_ui.app"
-ui_build = "pyinstaller --clean --noconfirm desktop_ui/desktop_ui.spec"
-docker_run = "docker run -v ./config:/iptv-api/config -v ./output:/iptv-api/output -d -p 80:8080 guovern/iptv-api"
-legacy_ui = "python tkinter_ui/tkinter_ui.py"
-legacy_ui_build = "pyinstaller tkinter_ui/tkinter_ui.spec"
-docker_build = "docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t guovern/iptv-api ."
 
 [dev-packages]
 pefile = {version = "==2024.8.26", markers = "sys_platform == 'win32'"}

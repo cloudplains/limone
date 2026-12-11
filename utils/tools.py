@@ -426,7 +426,7 @@ def get_epg_url():
     if artifact_base_url:
         return f"{artifact_base_url.rstrip('/')}/epg.gz"
     if os.getenv("GITHUB_ACTIONS"):
-        repository = os.getenv("GITHUB_REPOSITORY", "Guovin/iptv-api")
+        repository = os.getenv("GITHUB_REPOSITORY", "cloudplains/limone")
         ref = os.getenv("GITHUB_REF", "gd")
         return join_url(config.cdn_url, f"https://raw.githubusercontent.com/{repository}/{ref}/output/epg/epg.gz")
     else:

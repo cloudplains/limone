@@ -5,8 +5,8 @@ from typing import Callable
 import requests
 
 
-REPOSITORY_URL = "https://github.com/Guovin/iptv-api"
-LATEST_RELEASE_API = "https://api.github.com/repos/Guovin/iptv-api/releases/latest"
+REPOSITORY_URL = "https://github.com/cloudplains/limone"
+LATEST_RELEASE_API = "https://api.github.com/repos/cloudplains/limone/releases/latest"
 VERSION_CHECK_INTERVAL_SECONDS = 6 * 60 * 60
 
 
@@ -48,7 +48,7 @@ def parse_release(
 def check_latest_release(current_version: str, timeout: float = 4.0) -> dict:
     response = requests.get(
         LATEST_RELEASE_API,
-        headers={"User-Agent": "IPTV-API"},
+        headers={"User-Agent": "Limone"},
         timeout=timeout,
     )
     response.raise_for_status()

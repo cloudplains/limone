@@ -21,7 +21,7 @@ def _archive_path(prefix: str) -> str:
 
 
 def export_logs() -> str:
-    path = _archive_path("iptv-api-logs")
+    path = _archive_path("limone-logs")
     log_dir = os.path.join(constants.output_dir, "log")
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         if os.path.isdir(log_dir):
@@ -33,7 +33,7 @@ def export_logs() -> str:
 
 
 def export_diagnostics() -> str:
-    path = _archive_path("iptv-api-diagnostics")
+    path = _archive_path("limone-diagnostics")
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for source, name in [
             (resource_path("version.json"), "version.json"),

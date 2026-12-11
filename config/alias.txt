@@ -246,7 +246,6 @@ AMC电影,AMC电影台,amc电影台,amcmovies,AMC電影台,amc電影台
 浙江卫视,浙江衛視,浙江卫视高清,浙江卫视 高清,浙江卫视 8m1080,[BD]浙江卫视高清,[BD]浙江卫视 8m1080,[BD]浙江卫视 高清,浙江卫视HD,[BD]浙江卫视,浙江卫视hd,蓝莓台,浙江卫视频晴,浙江卫视HEVC,浙江卫视_HEVC,备用源1:浙江卫视,Zhejiang Satellite TV,Zhejiang_Satellite_TV,浙江卫视SD,浙江卫视咪咕
 兵团卫视,兵團衛視,兵团卫视高清,兵团卫视 高清,兵团卫视 8m1080,[BD]兵团卫视高清,[BD]兵团卫视 8m1080,[BD]兵团卫视 高清,兵团卫视HD,[BD]兵团卫视,兵团卫视高清 1080P,兵团卫视HD 1080P,兵团卫视hd,兵团卫视频晴,兵团卫视SD,兵团卫视咪咕
 
-# Source: https://github.com/Guovin/iptv-api/discussions/1082
 # Discussion #1082: imported from the linked attachment and direct-text comments.
 # Ambiguous aliases and cross-channel regular expressions are intentionally excluded to prevent stream mixing.
 1905环球经典,环球经典

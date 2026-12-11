@@ -1,11 +1,10 @@
 name: Generate playlist
 
-# 本仓库是独立新建的仓库（不是 Guovin/iptv-api 的 fork），因此按需求启用每周定时运行。
-# 结果仍只通过 Pages Artifact 与每次运行独立的 Release 发布，不提交回 Git。
+# Limone —— 每周定时生成 IPTV 订阅并发布到 GitHub Pages。
+# 结果只通过 Pages Artifact 发布，不提交回 Git。
 #
-# NOTE: This repository is standalone (not a fork of Guovin/iptv-api), so a weekly
-# scheduled run is enabled on purpose. Results are still published only through a
-# Pages artifact and a per-run release; they are never committed back to Git.
+# Limone generates the IPTV playlist weekly and publishes it to GitHub Pages.
+# Results are published only as a Pages artifact; they are never committed back to Git.
 
 on:
   workflow_dispatch:
@@ -38,12 +37,6 @@ jobs:
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
-
-      - name: Load upstream configuration
-        if: github.repository_owner == 'Guovin'
-        run: |
-          git fetch --depth=1 origin gd
-          git archive FETCH_HEAD config | tar -x
 
       - name: Record checked-out revision and state key
         id: source
