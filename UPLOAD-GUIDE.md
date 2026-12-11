@@ -45,7 +45,7 @@ https://cloudplains.github.io/limone/result.m3u
 https://cloudplains.github.io/limone/          # 结果预览页
 ```
 
-Pages 首次部署后需 1–2 分钟生效。每次运行的完整结果（含日志）也会发布到本仓库的 **Releases** 里（预发布版）。
+Pages 首次部署后需 1–2 分钟生效。结果只发布到 GitHub Pages，不再生成 Release。
 
 ---
 
