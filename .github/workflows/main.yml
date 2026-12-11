@@ -130,7 +130,7 @@ jobs:
           name: playlist-release-assets-${{ steps.release.outputs.tag }}
           path: release-assets
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 90
 
       - name: Report non-persistent configuration changes
         run: |
