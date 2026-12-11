@@ -1,15 +1,16 @@
 name: Generate playlist manually
 
-# ⚠️注意：请不要在 fork 的仓库中添加 `on: schedule` 定时任务（cron）。
-# 生成结果只能通过 Pages Artifact、每次运行独立的 Release 或外部端点发布，不得提交回 Git。
-# 如需要频繁更新或定时执行，请使用 Docker、命令行、GUI 或外部对象存储。
+# 本仓库是独立新建的仓库（不是 Guovin/iptv-api 的 fork），因此按需求启用每周定时运行。
+# 结果仍只通过 Pages Artifact 与每次运行独立的 Release 发布，不提交回 Git。
 #
-# ⚠️NOTICE: Do NOT add `on: schedule` cron triggers in forked repositories.
-# Publish generated results only through a Pages artifact, a per-run release, or an external endpoint; never commit them to Git.
-# Use Docker, the CLI, the GUI, or external object storage for frequent or scheduled runs.
+# NOTE: This repository is standalone (not a fork of Guovin/iptv-api), so a weekly
+# scheduled run is enabled on purpose. Results are still published only through a
+# Pages artifact and a per-run release; they are never committed back to Git.
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * 0'   # 每周一 06:00（Asia/Shanghai）
 
 permissions:
   contents: read
